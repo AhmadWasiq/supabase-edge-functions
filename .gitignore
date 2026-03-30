@@ -1,0 +1,9 @@
+.env
+.env.local
+.env.*.local
+.temp/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
